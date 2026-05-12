@@ -1,4 +1,4 @@
-# 
+# Enhance your trading with high-frequency Executor for birdeye sniper bot | slippage-control & multi-wallet-support, the #1 birdeye sniper bot. Includes slippage-control and
 
 
 
